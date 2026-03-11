@@ -12,7 +12,7 @@ import {
   Button,
   useDisclosure,
 } from "@heroui/react";
-const PLACE_HOLDER_IMAGE = "https://avatars.githubusercontent.com/u/86160567?s=200&v=4";
+const PLACE_HOLDER_IMAGE = "https://i.pravatar.cc/150?u=a04258114e29026302d";
 import { Link, Navigate, useNavigate } from "react-router-dom";
 import Comment from "../Comment/Comment";
 import { QueryClient, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";

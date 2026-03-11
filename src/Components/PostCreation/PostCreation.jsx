@@ -85,7 +85,7 @@ export default function PostCreation() {
         <div className="flex gap-2">
           <Avatar isBordered
             size="md"
-            src="https://i.pravatar.cc/150?u=a042581f4e29026704d"
+            src="https://i.pravatar.cc/150?u=a04258114e29026302d"
           />
           <input onClick={onOpen} type="text" className="w-full bg-slate-300 rounded-full" placeholder=" What's in Your Mind...!" />
         </div>
